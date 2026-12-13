@@ -1,0 +1,5 @@
+NIGHTFALL V59 — browser beta candidate
+Deploy the nine original application files to the existing GitHub repository and Render service. This checklist is for the developer, not a game asset.
+Changes: instanced tree crowns, varied grass colors, wider directional shadow coverage. Tree placement, trunk collision geometry, server and safety controls retained.
+Before public release: test Quest 3 comfort and frame rate in all graphics modes, four-player sessions, reconnect, shared events, tutorial and privacy controls. Keep V58 for rollback.
+Store preparation (V60): confirm current Meta distribution requirements with a parent/guardian, choose supported packaging route, build and test an installable package if required, complete developer verification and age/content ratings, prepare actual gameplay screenshots and trailer, finalize privacy policy and support contact, implement and test persistent blocking/reporting if public multiplayer is offered, then submit for review. This ZIP is a hosted browser game, not a signed APK or approved store submission.
