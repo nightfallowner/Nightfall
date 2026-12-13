@@ -4,3 +4,5 @@ Open the same hosted URL on both headsets. Start the game, use the safe cabin co
 Shared: player head position and yaw, Skinwalker position and server AI, day/night clock, room difficulty. Local only: hands, NPCs, weather, Overseer events, keys and individual round results. No headset testing yet.
 
 V57: temporary network failures retry automatically; sessions expire after 90 seconds. Shared world includes weather, NPCs, Overseer and keys. Headset testing pending.
+
+V58: Menu tutorial, safety confirmation, Comfort default, HIDE (local avatars), LEAVE (disconnect). Private rooms only. No reporting or persistent blocking system yet.
